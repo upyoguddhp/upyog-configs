@@ -60,19 +60,30 @@
               "path": "$.wardNumber"
             }
           },
+		  {
+		  	"variable": "wardNo",
+		  	"value": {
+		  		"path": "$.wardNo"
+		  	}
+		  },
           {
             "variable": "mobileNumber",
             "value": {
               "path": "$.mobileNumber"
             }
           },
-
           {
             "variable": "address",
             "value": {
               "path": "$.address"
             }
           },
+		  {
+		  	"variable": "correspondenceAddress",
+		  	"value": {
+		  		"path": "$.correspondenceAddress"
+		  	}
+		  },
           {
             "variable": "customerId",
             "value": {
@@ -163,6 +174,18 @@
               "path": "$.amountPaid"
             }
           },
+		  {
+		  	"variable": "advancePaid",
+		  	"value": {
+		  	  "path": "$.advancePaid"
+		  	}
+		  },
+          {
+            "variable": "amountDue",
+            "value": {
+              "path": "$.amountDue"
+            }
+          },
           {
             "variable": "paymentStatus",
             "value": {
@@ -180,8 +203,40 @@
             "value": {
               "path": "$.paymentDate"
             }
-          }
+          },
+          {
+            "variable": "paymentTxnModes",
+            "value": {
+              "path": "$.paymentTxnModes"
+            }
+          },
+		  {
+		  	"variable": "paymentTxnId",
+		  	"value": {
+		  		"path": "$.paymentTxnId"
+		  	}
+		  }
         ]
+      },
+      {
+        "table": {
+          "name": "ARREAR_BILL_TABLE_ROW",
+          "rowDataPath": "$.TABLE_ROW[?(@.tag=='ARREAR_BILL_TABLE_ROW')].values[*]",
+          "columnMappings": [
+            {
+              "header": "slNo",
+              "value": "slNo"
+            },
+            {
+              "header": "financialYear",
+              "value": "financialYear"
+            },
+            {
+              "header": "totalTax",
+              "value": "totalTax"
+            }
+          ]
+        }
       }
     ]
   }
